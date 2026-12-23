@@ -1,0 +1,2 @@
+$ ./shipments data/synthetic-empty.csv data/synthetic-fleet.csv output/T04.csv
+ERROR: no shipment records

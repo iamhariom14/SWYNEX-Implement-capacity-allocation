@@ -1,0 +1,6 @@
+position,shipment_id,zone,weight_kg,priority,status,vehicle_id,reason
+1,S1,A,30,high,ALLOCATED,V-A,
+2,S5,B,60,high,UNALLOCATED,,not enough remaining capacity
+3,S2,A,25,medium,UNALLOCATED,,not enough remaining capacity
+4,S3,A,20,low,ALLOCATED,V-A,
+5,S4,D,5,low,UNALLOCATED,,no vehicle for zone

@@ -1,0 +1,2 @@
+shipment_id,zone,weight,priority,vehicle_capacity
+SHIPMENT-0001,C,,low,93

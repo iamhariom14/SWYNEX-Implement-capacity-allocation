@@ -1,0 +1,17 @@
+$ ./shipments data/synthetic-overflow.csv data/synthetic-fleet.csv output/T03.csv
+2,S1,VALID,
+3,S2,VALID,
+4,S3,VALID,
+5,S4,VALID,
+6,S5,VALID,
+Rows: 5, valid: 5, rejected: 0
+Allocated: 2, unallocated: 3
+V-A: 50/50 kg
+V-B: 0/50 kg
+V-C: 0/50 kg
+position,shipment_id,zone,weight_kg,priority,status,vehicle_id,reason
+1,S1,A,30,high,ALLOCATED,V-A,
+2,S5,B,60,high,UNALLOCATED,,not enough remaining capacity
+3,S2,A,25,medium,UNALLOCATED,,not enough remaining capacity
+4,S3,A,20,low,ALLOCATED,V-A,
+5,S4,D,5,low,UNALLOCATED,,no vehicle for zone

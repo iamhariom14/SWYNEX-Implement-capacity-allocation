@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,16 allocated and 8 unallocated; no vehicle over 50 kg,16 allocated and 8 unallocated; no vehicle over 50 kg,Pass,evidence/T01.log
+T02,Missing or empty input,row rejected: missing value; 0 allocated,row rejected: missing value; 0 allocated,Pass,evidence/T02.log
+T03,Constraint violation,S1=V-A S5=unallocated S2=unallocated S3=V-A S4=unallocated,S1=V-A S5=unallocated S2=unallocated S3=V-A S4=unallocated,Pass,evidence/T03.log
+T04,Header only file,ERROR: no shipment records,ERROR: no shipment records,Pass,evidence/T04.log

@@ -1,0 +1,25 @@
+position,shipment_id,zone,weight_kg,priority,status,vehicle_id,reason
+1,SHIPMENT-0004,B,4,high,ALLOCATED,V-B,
+2,SHIPMENT-0007,C,3,high,ALLOCATED,V-C,
+3,SHIPMENT-0013,C,18,high,ALLOCATED,V-C,
+4,SHIPMENT-0014,A,6,high,ALLOCATED,V-A,
+5,SHIPMENT-0015,C,10,high,ALLOCATED,V-C,
+6,SHIPMENT-0016,A,4,high,ALLOCATED,V-A,
+7,SHIPMENT-0019,C,18,high,ALLOCATED,V-C,
+8,SHIPMENT-0020,A,6,high,ALLOCATED,V-A,
+9,SHIPMENT-0021,B,5,high,ALLOCATED,V-B,
+10,SHIPMENT-0022,B,13,high,ALLOCATED,V-B,
+11,SHIPMENT-0008,A,9,medium,ALLOCATED,V-A,
+12,SHIPMENT-0010,A,19,medium,ALLOCATED,V-A,
+13,SHIPMENT-0017,A,7,medium,UNALLOCATED,,not enough remaining capacity
+14,SHIPMENT-0018,B,10,medium,ALLOCATED,V-B,
+15,SHIPMENT-0023,A,1,medium,ALLOCATED,V-A,
+16,SHIPMENT-0024,C,2,medium,UNALLOCATED,,not enough remaining capacity
+17,SHIPMENT-0001,C,6,low,UNALLOCATED,,not enough remaining capacity
+18,SHIPMENT-0002,A,3,low,ALLOCATED,V-A,
+19,SHIPMENT-0003,B,13,low,ALLOCATED,V-B,
+20,SHIPMENT-0005,C,15,low,UNALLOCATED,,not enough remaining capacity
+21,SHIPMENT-0006,C,3,low,UNALLOCATED,,not enough remaining capacity
+22,SHIPMENT-0009,B,15,low,UNALLOCATED,,not enough remaining capacity
+23,SHIPMENT-0011,A,13,low,UNALLOCATED,,not enough remaining capacity
+24,SHIPMENT-0012,B,18,low,UNALLOCATED,,not enough remaining capacity

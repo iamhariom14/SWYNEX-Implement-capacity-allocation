@@ -1,0 +1,7 @@
+$ ./shipments data/synthetic-missing.csv data/synthetic-fleet.csv output/T02.csv
+2,SHIPMENT-0001,REJECTED,missing value
+Rows: 1, valid: 0, rejected: 1
+Allocated: 0, unallocated: 0
+V-A: 0/50 kg
+V-B: 0/50 kg
+V-C: 0/50 kg

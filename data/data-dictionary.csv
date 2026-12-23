@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+shipment_id,SHIPMENT-0001,Synthetic identifier; preserve as text
+zone,C,Zone; fictional practice value
+weight,6,Weight; fictional practice value
+priority,low,Priority; fictional practice value
+vehicle_capacity,93,Vehicle capacity; fictional practice value
